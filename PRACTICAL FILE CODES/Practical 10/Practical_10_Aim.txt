@@ -1,0 +1,6 @@
+Practical 10
+Aim: To understand the basic concepts of cloud computing service models (IaaS, PaaS, and SaaS) and deployment models through hands-on activities.
+
+Details:
+- Distinguished IaaS (Virtual machines, storage, networking), PaaS (Managed runtime and platform), and SaaS (Ready-to-use software over the internet).
+- Identified Public, Private, Hybrid, and Community cloud deployment models and compute/storage/network resource categories.

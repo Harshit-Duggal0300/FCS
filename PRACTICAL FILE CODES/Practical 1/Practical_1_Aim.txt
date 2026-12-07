@@ -1,0 +1,13 @@
+Practical 1
+Title: Installation, GCC Compiler, Basic Linux Commands, and Time Stamping
+
+Aim:
+1. Installation: Configuration & Customisations of Linux
+2. Introduction to GCC compiler: Basics of GCC, Compilation of program, Execution of program
+3. Time stamping, Automating the execution using makefile.
+
+Details:
+- Verified and installed GCC (build-essential) on Ubuntu Linux.
+- Practised basic Linux commands (ls, whoami, mkdir, cd, pwd, rmdir, touch, nano/vi, cat, cp, mv, rm, ln, clear, ps, echo, grep).
+- Compiled and executed a C program (Practical_1.c) using gcc and ./a.out.
+- Inspected and modified file access/modify timestamps using stat and touch (-a -t, -m -t).

@@ -1,0 +1,6 @@
+Practical 13
+Aim: To analyze computer system performance by monitoring CPU utilization, memory usage, disk activity, and running processes using Linux system monitoring commands such as top, htop, vmstat, iostat, and free.
+
+Details:
+- Monitored running processes and CPU/memory load using top and htop.
+- Inspected memory statistics using free -h, periodic system activity via vmstat 1 5, and disk I/O via iostat -xz 1 3.

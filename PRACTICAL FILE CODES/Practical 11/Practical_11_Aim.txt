@@ -1,0 +1,6 @@
+Practical 11
+Aim: To create and configure a cloud-based virtual machine and perform basic Linux operations on the virtual machine.
+
+Details:
+- Configured SSH key permissions (chmod 400) and connected to a cloud Linux VM via SSH.
+- Executed basic Linux inspection commands (hostname, uname -a, pwd, ls, date, free -h) and closed the session with exit.
